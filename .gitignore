@@ -1,0 +1,5 @@
+node_modules/
+.chrome-profile/
+.chrome-debug-profile/
+places.txt
+.takeout-jobs/

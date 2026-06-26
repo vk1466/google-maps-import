@@ -1,0 +1,11 @@
+{
+  "name": "google-maps-import",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import": "node import-places.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.2.0"
+  }
+}
